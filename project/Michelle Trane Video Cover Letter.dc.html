@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;padding:0;background:#071E30;}
+  *{text-wrap:pretty;}
+  a{color:oklch(0.72 0.12 190);text-decoration:none;}
+  a:hover{color:oklch(0.8 0.1 190);}
+  @keyframes barGrow{from{transform:scaleX(0);}to{transform:scaleX(1);}}
+</style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%" data-uneditable="">
+
+  <section data-label="Cover" data-screen-label="Cover" data-speaker-notes="Hello, I'm Michelle Taylor. Rather than a traditional cover letter, I wanted to speak with you directly about leading Enterprise Quality at Trane Technologies." style="height:100%;box-sizing:border-box;background:radial-gradient(120% 120% at 80% 10%, #0E3A5C 0%, #071E30 60%);color:#F4F6F7;font-family:'Inter',sans-serif;padding:130px 120px;display:flex;flex-direction:column;justify-content:center;gap:44px;">
+    <div style="display:flex;align-items:center;gap:20px;">
+      <div style="width:52px;height:4px;background:oklch(0.72 0.12 190);"></div>
+      <div style="font-size:26px;letter-spacing:0.32em;font-weight:600;color:oklch(0.78 0.1 190);">A VIDEO COVER LETTER</div>
+    </div>
+    <div style="display:flex;align-items:center;gap:64px;">
+      <div style="flex:1;">
+        <div style="font-size:104px;font-weight:700;letter-spacing:-0.02em;line-height:1.02;">Michelle L. Taylor</div>
+        <div style="font-size:44px;font-weight:400;color:#C8D6DF;margin-top:24px;">Candidate — VP, Enterprise Quality</div>
+        <div style="font-size:30px;color:#8FA6B4;margin-top:14px;">Trane Technologies · Global Integrated Supply Chain</div>
+      </div>
+      <div style="width:280px;height:280px;border-radius:50%;flex-shrink:0;background:repeating-linear-gradient(135deg,#0E3A5C 0 14px,#0B2E49 14px 28px);border:2px solid rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;">
+        <span style="font-family:'Roboto Mono',monospace;font-size:20px;color:#7C93A2;">headshot</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="Return to Trane" data-screen-label="Return to Trane" data-speaker-notes="I know Trane from the inside. From 2021 to 2024 I led Advanced Quality Planning for Commercial HVAC — our largest revenue business. I understand the products, the operating culture, and the people. I'm not starting from a blank page; I'm returning to build on work I helped begin." style="height:100%;box-sizing:border-box;background:#F4F6F7;color:#0A2A43;font-family:'Inter',sans-serif;padding:110px 120px 90px;display:flex;flex-direction:column;justify-content:flex-start;gap:56px;">
+    <div style="font-size:30px;letter-spacing:0.28em;font-weight:600;color:oklch(0.6 0.1 190);">A RETURN TO TRANE</div>
+    <div style="font-size:88px;font-weight:700;letter-spacing:-0.02em;line-height:1.05;max-width:1400px;">I know Trane from the inside.</div>
+    <div style="display:flex;gap:28px;align-items:stretch;margin-top:8px;">
+      <div style="width:5px;background:oklch(0.72 0.12 190);border-radius:3px;"></div>
+      <div style="font-size:38px;line-height:1.4;color:#33505F;max-width:1250px;">
+        <span style="font-weight:600;color:#0A2A43;">Director, Advanced Quality Planning — Commercial HVAC</span>, 2021–2024. I understand the products, the operating culture, and the people.
+      </div>
+    </div>
+  </section>
+
+  <section data-label="The Mandate" data-screen-label="The Mandate" data-speaker-notes="This role carries a clear mandate — a fifty percent reduction in Cost of Poor Quality by 2030, a unified global quality management system, and a culture where quality is everyone's responsibility. I've spent thirty years standing up exactly these systems across global, multi-plant operations." style="height:100%;box-sizing:border-box;background:#071E30;color:#F4F6F7;font-family:'Inter',sans-serif;padding:110px 120px 90px;display:flex;flex-direction:column;justify-content:flex-start;gap:60px;">
+    <div style="font-size:30px;letter-spacing:0.28em;font-weight:600;color:oklch(0.78 0.1 190);">THE ENTERPRISE QUALITY MANDATE</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:40px;">
+      <div style="background:#0C2C46;border-radius:14px;padding:48px 40px;display:flex;flex-direction:column;gap:20px;">
+        <div style="font-size:96px;font-weight:700;letter-spacing:-0.03em;color:oklch(0.75 0.13 75);line-height:1;">50%</div>
+        <div style="font-size:34px;line-height:1.3;color:#DCE6EC;">reduction in Cost of Poor Quality by 2030</div>
+      </div>
+      <div style="background:#0C2C46;border-radius:14px;padding:48px 40px;display:flex;flex-direction:column;gap:20px;">
+        <div style="font-size:96px;font-weight:700;letter-spacing:-0.03em;color:oklch(0.72 0.12 190);line-height:1;">1</div>
+        <div style="font-size:34px;line-height:1.3;color:#DCE6EC;">unified global quality management system</div>
+      </div>
+      <div style="background:#0C2C46;border-radius:14px;padding:48px 40px;display:flex;flex-direction:column;gap:20px;">
+        <div style="font-size:96px;font-weight:700;letter-spacing:-0.03em;color:oklch(0.72 0.12 245);line-height:1;">All</div>
+        <div style="font-size:34px;line-height:1.3;color:#DCE6EC;">quality as everyone's responsibility</div>
+      </div>
+    </div>
+    <div style="font-size:34px;color:#8FA6B4;line-height:1.4;max-width:1400px;">I've spent three decades standing up exactly these systems across global, multi-plant operations.</div>
+  </section>
+
+  <section data-label="Competitive Advantage" data-screen-label="Competitive Advantage" data-speaker-notes="Within my first ninety days at Trane, I was asked to lead the Quality Critical Strategic Decisions process. My cross-functional team defined the roadmap and operating model to make quality Trane's competitive advantage for the next five years. That roadmap connected field reliability data back to engineering and design." style="height:100%;box-sizing:border-box;background:#F4F6F7;color:#0A2A43;font-family:'Inter',sans-serif;padding:110px 120px 90px;display:flex;flex-direction:column;justify-content:flex-start;gap:48px;">
+    <div style="font-size:30px;letter-spacing:0.28em;font-weight:600;color:oklch(0.6 0.1 190);">QUALITY AS THE COMPETITIVE ADVANTAGE</div>
+    <div style="font-size:62px;font-weight:700;letter-spacing:-0.015em;line-height:1.14;max-width:1550px;">Within my first <span style="color:oklch(0.55 0.13 190);">90 days</span>, I led the Quality Critical Strategic Decisions process — the five-year roadmap to make quality Trane's competitive advantage.</div>
+    <div style="display:flex;gap:28px;align-items:stretch;margin-top:8px;">
+      <div style="width:5px;background:oklch(0.72 0.12 190);border-radius:3px;"></div>
+      <div style="font-size:36px;line-height:1.4;color:#33505F;max-width:1300px;">A cross-functional roadmap and operating model — connecting field reliability data back to engineering and design.</div>
+    </div>
+  </section>
+
+  <section data-label="Proven Impact" data-screen-label="Proven Impact" data-speaker-notes="The results were real. We delivered one hundred million dollars in quality improvements, captured forty-eight and a half million in cost savings, and supported three and a half billion in revenue growth by embedding reliability into new product development." style="height:100%;box-sizing:border-box;background:radial-gradient(120% 120% at 15% 90%, #0E3A5C 0%, #071E30 60%);color:#F4F6F7;font-family:'Inter',sans-serif;padding:110px 120px 90px;display:flex;flex-direction:column;justify-content:flex-start;gap:64px;">
+    <div style="font-size:30px;letter-spacing:0.28em;font-weight:600;color:oklch(0.78 0.1 190);">PROVEN IMPACT AT TRANE</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:56px;align-items:start;">
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        <div style="font-size:128px;font-weight:700;letter-spacing:-0.04em;line-height:0.9;color:oklch(0.75 0.13 75);">$100M</div>
+        <div style="font-size:34px;line-height:1.3;color:#DCE6EC;">in quality improvements across product platforms</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        <div style="font-size:128px;font-weight:700;letter-spacing:-0.04em;line-height:0.9;color:oklch(0.72 0.12 190);">$48.5M</div>
+        <div style="font-size:34px;line-height:1.3;color:#DCE6EC;">in quality cost savings captured</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        <div style="font-size:128px;font-weight:700;letter-spacing:-0.04em;line-height:0.9;color:oklch(0.72 0.12 245);">$3.5B</div>
+        <div style="font-size:34px;line-height:1.3;color:#DCE6EC;">revenue growth supported, 2021–2024</div>
+      </div>
+    </div>
+    <div style="font-size:34px;color:#8FA6B4;line-height:1.4;max-width:1500px;">By embedding reliability and structured problem-solving into New Product Development.</div>
+  </section>
+
+  <section data-label="COPQ Roadmap" data-screen-label="COPQ Roadmap" data-speaker-notes="Cutting COPQ in half is achievable with rigor. It means an operating model that lifts first-pass yield, design for manufacturing that reduces warranty cost, and data analytics — increasingly AI — that turn field signals into engineering action. Reliable products protect margin, cash flow, and growth." style="height:100%;box-sizing:border-box;background:#F4F6F7;color:#0A2A43;font-family:'Inter',sans-serif;padding:110px 120px 90px;display:flex;flex-direction:column;justify-content:flex-start;gap:52px;">
+    <div style="display:flex;align-items:baseline;gap:28px;">
+      <div style="font-size:30px;letter-spacing:0.28em;font-weight:600;color:oklch(0.6 0.1 190);">A ROADMAP TO CUT COPQ IN HALF</div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:36px;">
+      <div style="border-top:5px solid oklch(0.72 0.12 190);padding-top:28px;display:flex;flex-direction:column;gap:16px;">
+        <div style="font-size:40px;font-weight:700;">First-Pass Yield ↑</div>
+        <div style="font-size:30px;line-height:1.35;color:#33505F;">An operating model that improves manufacturing productivity with rigor.</div>
+      </div>
+      <div style="border-top:5px solid oklch(0.72 0.12 190);padding-top:28px;display:flex;flex-direction:column;gap:16px;">
+        <div style="font-size:40px;font-weight:700;">Design for Manufacturing</div>
+        <div style="font-size:30px;line-height:1.35;color:#33505F;">Design-for-quality that reduces warranty cost at the source.</div>
+      </div>
+      <div style="border-top:5px solid oklch(0.72 0.12 190);padding-top:28px;display:flex;flex-direction:column;gap:16px;">
+        <div style="font-size:40px;font-weight:700;">Data &amp; AI</div>
+        <div style="font-size:30px;line-height:1.35;color:#33505F;">Analytics that turn field signals into engineering action.</div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:32px;background:#0A2A43;border-radius:14px;padding:40px 48px;color:#F4F6F7;">
+      <div style="font-size:96px;font-weight:700;letter-spacing:-0.03em;color:oklch(0.78 0.13 75);line-height:1;">−50%</div>
+      <div style="font-size:36px;line-height:1.35;">Reliable products protect margin, cash flow, and growth.</div>
+    </div>
+  </section>
+
+  <section data-label="Breadth" data-screen-label="Breadth" data-speaker-notes="I've led four-hundred-person, six-continent organizations across automotive, industrial, and utility sectors — transforming supplier, manufacturing, and customer quality. And I lead with purpose, as co-chair of the Black Employee Network, investing in people and their careers." style="height:100%;box-sizing:border-box;background:#071E30;color:#F4F6F7;font-family:'Inter',sans-serif;padding:110px 120px 90px;display:flex;flex-direction:column;justify-content:flex-start;gap:60px;">
+    <div style="font-size:30px;letter-spacing:0.28em;font-weight:600;color:oklch(0.78 0.1 190);">THREE DECADES, SIX CONTINENTS</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:48px;">
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div style="font-size:104px;font-weight:700;letter-spacing:-0.03em;line-height:1;color:#F4F6F7;">30+</div>
+        <div style="font-size:32px;color:#9DB2BF;">years in global quality</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div style="font-size:104px;font-weight:700;letter-spacing:-0.03em;line-height:1;color:#F4F6F7;">6</div>
+        <div style="font-size:32px;color:#9DB2BF;">continents of operations</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div style="font-size:104px;font-weight:700;letter-spacing:-0.03em;line-height:1;color:#F4F6F7;">400</div>
+        <div style="font-size:32px;color:#9DB2BF;">person organization led</div>
+      </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:4px;">
+      <span style="font-size:28px;padding:12px 26px;border:1px solid rgba(255,255,255,0.18);border-radius:100px;color:#DCE6EC;">Automotive</span>
+      <span style="font-size:28px;padding:12px 26px;border:1px solid rgba(255,255,255,0.18);border-radius:100px;color:#DCE6EC;">Industrial</span>
+      <span style="font-size:28px;padding:12px 26px;border:1px solid rgba(255,255,255,0.18);border-radius:100px;color:#DCE6EC;">Utility</span>
+      <span style="font-size:28px;padding:12px 26px;border:1px solid rgba(255,255,255,0.18);border-radius:100px;color:#DCE6EC;">Supplier · Manufacturing · Customer Quality</span>
+    </div>
+    <div style="display:flex;gap:28px;align-items:stretch;">
+      <div style="width:5px;background:oklch(0.72 0.12 190);border-radius:3px;"></div>
+      <div style="font-size:34px;line-height:1.4;color:#B9C9D3;max-width:1400px;">Leading with purpose — Co-Chair of the Black Employee Network, investing in people and their careers.</div>
+    </div>
+  </section>
+
+  <section data-label="Close" data-screen-label="Close" data-speaker-notes="Quality can be Trane's greatest competitive advantage. I'd be honored to lead that work. Thank you — let's boldly go." style="height:100%;box-sizing:border-box;background:radial-gradient(120% 120% at 80% 90%, #0E3A5C 0%, #071E30 60%);color:#F4F6F7;font-family:'Inter',sans-serif;padding:130px 120px;display:flex;flex-direction:column;justify-content:center;gap:44px;">
+    <div style="font-size:96px;font-weight:700;letter-spacing:-0.02em;line-height:1.05;max-width:1550px;">Quality can be Trane's greatest competitive advantage.</div>
+    <div style="font-size:44px;font-weight:400;color:#C8D6DF;max-width:1300px;line-height:1.35;">I'd be honored to lead that work. <span style="color:oklch(0.78 0.1 190);font-weight:600;">Let's boldly go.</span></div>
+    <div style="display:flex;align-items:center;gap:20px;margin-top:24px;">
+      <div style="width:52px;height:4px;background:oklch(0.72 0.12 190);"></div>
+      <div style="font-size:30px;color:#9DB2BF;">Michelle L. Taylor · (317) 946-1188 · mpt20487@gmail.com · linkedin.com/in/mlt8</div>
+    </div>
+  </section>
+
+</x-import>
+
+<div style="position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:9999;display:flex;flex-direction:column;align-items:center;gap:12px;font-family:'Inter',sans-serif;">
+  <sc-if value="{{ caption }}" hint-placeholder-val="{{ true }}">
+    <div style="max-width:1100px;background:rgba(7,30,48,0.94);color:#EAF1F5;font-size:22px;line-height:1.45;padding:18px 28px;border-radius:12px;border:1px solid rgba(255,255,255,0.12);text-align:center;backdrop-filter:blur(6px);">{{ caption }}</div>
+  </sc-if>
+  <div style="display:flex;align-items:center;gap:12px;background:rgba(7,30,48,0.94);border:1px solid rgba(255,255,255,0.14);border-radius:100px;padding:10px 14px;backdrop-filter:blur(6px);">
+    <button onClick="{{ togglePlay }}" style="border:none;cursor:pointer;background:oklch(0.72 0.12 190);color:#04202E;font-weight:700;font-size:18px;padding:12px 26px;border-radius:100px;font-family:inherit;">{{ playLabel }}</button>
+    <button onClick="{{ restart }}" style="border:1px solid rgba(255,255,255,0.22);cursor:pointer;background:transparent;color:#DCE6EC;font-size:18px;padding:12px 22px;border-radius:100px;font-family:inherit;">Restart</button>
+    <span style="color:#8FA6B4;font-size:16px;padding:0 8px;">Auto-advances · ~{{ totalTime }}s</span>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  durations = [9, 17, 19, 19, 17, 19, 16, 13];
+  scripts = [
+    "Hello, I'm Michelle Taylor. Rather than a traditional cover letter, I wanted to speak with you directly about leading Enterprise Quality at Trane Technologies.",
+    "I know Trane from the inside. From 2021 to 2024 I led Advanced Quality Planning for Commercial HVAC — our largest revenue business. I'm not starting from a blank page; I'm returning to build on work I helped begin.",
+    "This role carries a clear mandate — a 50% reduction in Cost of Poor Quality by 2030, a unified global quality management system, and a culture where quality is everyone's responsibility.",
+    "Within my first 90 days at Trane, I led the Quality Critical Strategic Decisions process — the five-year roadmap to make quality Trane's competitive advantage, connecting field reliability data back to engineering and design.",
+    "The results were real: $100 million in quality improvements, $48.5 million in cost savings, and $3.5 billion in revenue growth supported by embedding reliability into new product development.",
+    "Cutting COPQ in half is achievable with rigor — an operating model that lifts first-pass yield, design for manufacturing that reduces warranty cost, and data and AI that turn field signals into engineering action.",
+    "I've led 400-person, six-continent organizations across automotive, industrial, and utility sectors. And I lead with purpose, as co-chair of the Black Employee Network.",
+    "Quality can be Trane's greatest competitive advantage. I'd be honored to lead that work. Thank you — let's boldly go."
+  ];
+  state = { playing: false, idx: 0 };
+
+  componentDidMount() {
+    this.deck = document.querySelector('deck-stage');
+  }
+  componentWillUnmount() { clearTimeout(this.timer); }
+
+  goTo(i) {
+    if (this.deck && this.deck.goTo) this.deck.goTo(i);
+    this.setState({ idx: i });
+  }
+  schedule(i) {
+    this.timer = setTimeout(() => {
+      const next = i + 1;
+      if (next < this.durations.length) { this.goTo(next); this.schedule(next); }
+      else { this.setState({ playing: false }); }
+    }, this.durations[i] * 1000);
+  }
+  play() {
+    if (this.state.playing) return;
+    let i = this.state.idx;
+    if (i >= this.durations.length - 1) i = 0;
+    this.setState({ playing: true });
+    this.goTo(i);
+    this.schedule(i);
+  }
+  pause() { clearTimeout(this.timer); this.setState({ playing: false }); }
+  restart() { clearTimeout(this.timer); this.setState({ playing: false, idx: 0 }); this.goTo(0); }
+
+  renderVals() {
+    return {
+      playing: this.state.playing,
+      playLabel: this.state.playing ? 'Pause' : 'Play narration',
+      caption: this.state.playing ? this.scripts[this.state.idx] : '',
+      totalTime: this.durations.reduce((a, b) => a + b, 0),
+      togglePlay: () => this.state.playing ? this.pause() : this.play(),
+      restart: () => this.restart()
+    };
+  }
+}
+</script>
+</body>
+</html>
