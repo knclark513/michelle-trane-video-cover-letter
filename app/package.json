@@ -1,0 +1,21 @@
+{
+  "name": "michelle-trane-video-cover-letter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Michelle L. Taylor — audio-narrated video cover letter deck for VP, Enterprise Quality at Trane Technologies.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.61.1",
+    "vite": "^5.4.11"
+  }
+}
